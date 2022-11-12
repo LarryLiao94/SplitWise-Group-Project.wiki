@@ -20,16 +20,17 @@
 * Users can see all friends
 
 ## Groups Full CRUD Feature (User must be logged in)
-* Users can create a group or expense
-* Users can see group or expense transactions
-* Users can delete groups and expense transactions
-* Users can edit groups and expense transactions
-* Users can see groups and expense transactions other users have created in mutual groups
+* Users can create a group 
+* Users can see group transactions
+* Users can delete groups transactions
+* Users can edit groups transactions
+* Users can see groups transactions other users have created in mutual groups
 
 ## Expenses Full CRUD Feature (User must be logged in)
 * Users can create an expense
 * Users can see expense transactions
 * Users can delete expense transactions
+* Users can edit expense transactions
 
 ## Comments Full CRUD Feature (User must be logged in)
 * Users can comment on expense and group transactions
